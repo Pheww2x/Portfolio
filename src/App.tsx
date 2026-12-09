@@ -405,11 +405,15 @@ function App() {
       <main>
         <section id="home" className="hero section is-visible">
           <div className="hero-content reveal">
-            <p className="eyebrow">Software Developer</p>
+            <div className="hero-identity">
+              <img className="hero-logo" src="/joshua-moreno-logo.jpeg" alt="" width="56" height="56" />
+              <div className="hero-identity-copy">
+                <p className="hero-identity-name">Joshua Moreno</p>
+                <p className="hero-identity-role">Software Developer</p>
+              </div>
+            </div>
             <h1>
-              Joshua
-              <br />
-              Moreno
+              I turn ideas into <em>working software.</em>
             </h1>
             <p className="hero-intro">
               I build practical software at the intersection of full-stack development,
