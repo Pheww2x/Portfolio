@@ -1,0 +1,76 @@
+:root {
+  --font-sans: Inter, "Segoe UI Variable", "Segoe UI", Arial, sans-serif;
+  font-family: var(--font-sans);
+  color: #20231f;
+  background: #f4f3ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #20231f;
+  --muted: #686b64;
+  --line: #d7d7d0;
+  --paper: #f4f3ef;
+  --paper-light: #fafaf7;
+  --green: #2f7d62;
+  --copy: #555950;
+  --soft: #e7e8e2;
+  --soft-border: #cfd2ca;
+  --button-bg: #20231f;
+  --button-text: #ffffff;
+  --contact-bg: #20231f;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  color: #e9ebe5;
+  background: #191c19;
+  --ink: #e9ebe5;
+  --muted: #a4aa9f;
+  --line: #393e38;
+  --paper: #191c19;
+  --paper-light: #222622;
+  --green: #77b89a;
+  --copy: #c0c5bb;
+  --soft: #292e29;
+  --soft-border: #444b43;
+  --button-bg: #dce4da;
+  --button-text: #191c19;
+  --contact-bg: #101210;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  transition: background 180ms ease, color 180ms ease;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: #cadccd;
+}
